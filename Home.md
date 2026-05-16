@@ -4,6 +4,8 @@ The mod is fairly straightforward yet flexible as certain behaviours can be conf
 ## 1. What does this mod do? 
 This mod adds a couple of new food items as well as a single block - the drying rack - which allows players to hang up items; if the item has an associated drying recipe, it will turn into the specified result item after the amount of time specified in the recipe - if not, the item will just keep hanging there.
 
+![Food](https://cdn.modrinth.com/data/m4kq8qPA/images/21ea035e6c3e4595386b261e18234421fb886966.png)
+
 ### Crafting
 The drying rack can be crafted with 3 slabs (of any kind) arranged horizontally:
 
