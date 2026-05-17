@@ -18,4 +18,21 @@ To begin the drying process, right-click the drying rack while holding the ingre
 
 By default, placing a lit campfire underneath the drying rack will make the item dry twice as fast.
 
-You can turn on weather interactions in the config to make it so that rainfall will slowly undo progress for each tick the drying rack is exposed to rain 
+You can turn on weather interactions in the config to make it so that rainfall will slowly undo progress for each tick the drying rack is exposed to rain
+## 2. Adding recipes
+You can add your own drying recipes via datapacks, just add your recipe.json to your_pack/data/rackitup/recipes/
+
+**Example JSON:**
+```json
+{
+  "type": "rackitup:drying",
+  "ingredient": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "result": {
+    "item": "rackitup:monster_jerky",
+    "count": 1
+  },
+  "time": 12000
+}
+```
