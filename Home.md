@@ -16,5 +16,6 @@ To begin the drying process, right-click the drying rack while holding the ingre
 
 ![Drying in JEI](https://cdn.modrinth.com/data/m4kq8qPA/images/f19db8b1cf4389cf4e99ca4bfcc44ef18cf1d490.png)
 
-By default, placing a lit campfire underneath the drying rack will make the item dry twice as fast, but direct rainfall will slowly undo your progress for each tick that the drying rack is exposed to rain 
+By default, placing a lit campfire underneath the drying rack will make the item dry twice as fast.
 
+You can turn on weather interactions in the config to make it so that rainfall will slowly undo progress for each tick the drying rack is exposed to rain 
